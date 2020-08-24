@@ -1,4 +1,4 @@
-Welcome to the ku-polls wiki!
+# KU Polls
 
 [Requirements](https://github.com/Ing140943/ku-polls/wiki/%23Requirements)
 
