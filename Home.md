@@ -1,6 +1,6 @@
 # KU Polls
 
-[Requirements](https://github.com/Ing140943/ku-polls/wiki/%23Requirements)
+[Requirements](https://github.com/Ing140943/ku-polls/wiki/Requirements)
 
-[Vision-statement](https://github.com/Ing140943/ku-polls/wiki/%23Vision-Statement)
+[Vision-statement](https://github.com/Ing140943/ku-polls/wiki/Vision-Statement)
 
