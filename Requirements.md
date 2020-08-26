@@ -1,11 +1,8 @@
-Characteristics of good requirements are:
 
-1. Clear
-2. Consistent
-3. Complete
-4. Feasible
-5. Necessary
-6. Unambiguous
-7. Testable
-8. Singular (one requirement is one thing)
-9. written as complete sentences with good English!
+
+1. The polls should set a deadline for the vote.
+2. The polls allow the user to vote only 1 time.
+3. The user should understand the polls correctly(not vote for fun).
+4. The user should see the result after they finish voting.
+5. The list of the polls should clear and unambiguous for better user's understanding.
+6. The polls should have the same questions all times.
