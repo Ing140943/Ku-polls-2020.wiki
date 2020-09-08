@@ -1,9 +1,9 @@
-# Goal
+## Goal
 
 ## Features
 
-# Task
+## Task
 
-# Acceptance Criteria
+## Acceptance Criteria
  
-# Retrospective
+## Retrospective
