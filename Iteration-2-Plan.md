@@ -1,19 +1,16 @@
 ## Goal
-Generate Ku-polls that have interesting 2 questions. We can edit the questions on the admin site.
+Ku-polls have more functional. They have an end date for each poll. It will navigate the user to the page if the user votes the unavailable polls.
 
 ## Features
 1. Having end date for the polls.
 2. Having navigation systems for the user when they vote for the polls that are not allowed.
-3. Admin can edit every question in the admin site.
-4. Admin can add the question on the admin site.
-5. Admin can see the amount of voting for each choice and can edit it.
-
+3. Having a link to the polls that is available.
+4. On the voting results page, can back to the list of polls.
 ## Acceptance Criteria
-1. The user should see the questions on the home page.
-2. Each question should have clear choices.
-3. The polls should count the number of voting for each choice correctly.
-4. The polls should show the correct result.
-5. The polls should pass all test cases in code.
+1. The user should see the end date of each poll.
+2. The link should work(Can back to the list of the polls).
+3. When the user vote unavailable polls should see the errors. message.
+
 
  
 ## Retrospective
